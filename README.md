@@ -5,7 +5,7 @@ Final-year Computer Science student and full‑stack developer focused on buildi
 
 ---
 
-## 🧰 Tech Stack
+##  Tech Stack
 
 **Languages**  
 - Java · Python · JavaScript
