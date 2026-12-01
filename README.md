@@ -8,7 +8,7 @@ Final-year Computer Science student and full‑stack developer focused on buildi
 ##  Tech Stack
 
 **Languages**  
-- Java · Python · JavaScript
+- Python · JavaScript
 
 **Frontend**  
 - HTML · CSS . React . Next.js
@@ -17,7 +17,7 @@ Final-year Computer Science student and full‑stack developer focused on buildi
 - Node.js · Express.js · Node.js
 
 **Databases**  
-- PostgreSQL · MySQL 
+- MySQL . Supabase
 
 **DevOps / Cloud / Tools**  
 - AWS · Docker · Git
